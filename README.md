@@ -6,9 +6,7 @@
 
 ![Demo: a slide deck becomes a narrated video with subtitles](docs/demo.gif)
 
-**▶ Live demo:** _link_ · **🎬 Walkthrough video (with sound):** _link_
-
-> 🔒 Source code is private. **Available to prospective clients on request.** Message me on Upwork: _link_
+> 🔒 Source code is private. **Available to prospective clients on request.** Contact me through [Magdapio Technology Solutions on GitHub](https://github.com/magdapio-tech).
 
 ---
 
@@ -78,7 +76,7 @@ Sole developer: requirements, slide renderer, subtitle timing, voice and transla
 ### Need something like this?
 
 I build tools that automate content production: narrated videos, AI voice, document and slide processing, and batch pipelines, including the interface your team uses. I can adapt this to your decks, languages and voices.
-**Hire me on Upwork:** _link_
+**Get in touch:** [github.com/magdapio-tech](https://github.com/magdapio-tech)
 
 ---
 
@@ -120,7 +118,7 @@ Python 3.12 · python-pptx · Pillow · NumPy · ffmpeg · edge-tts · OpenAI AP
 ### お問い合わせ
 
 ナレーション動画、AI音声、資料・スライドの自動処理、バッチ処理など、コンテンツ制作を自動化するツールを、チームの皆さまが使う画面まで含めて開発します。お手持ちの資料・言語・音声に合わせてカスタマイズ可能です。
-**Upworkでご連絡ください：** _link_
+**ご連絡はこちら：** [github.com/magdapio-tech](https://github.com/magdapio-tech)
 
 ---
 
